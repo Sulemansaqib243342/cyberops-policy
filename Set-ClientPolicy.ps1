@@ -29,6 +29,6 @@ try {
 
 # (c) Account policy
 try {
-    net accounts /minpwlen:10 /maxpwage:90 /lockoutthreshold:5 /lockoutduration:30 /lockoutwindow:30 | Out-Null
+    net accounts /minpwlen:12 /maxpwage:90 /lockoutthreshold:5 /lockoutduration:30 /lockoutwindow:30 | Out-Null
     Log "Account policy enforced"
 } catch { Log "Account policy FAILED: $_" }
